@@ -32,7 +32,7 @@ Repositorio oficial de binarios firmados y paquetes compilados de **Ardek Browse
   tar -xzf ardek-browser-linux-x64.tar.gz
   ./ardek-browser/ardek-browser
   ```
-- **Arch Linux (`PKGBUILD`):** [PKGBUILD](https://github.com/Ardek-Things/ardek-browser-releases/releases/download/linux-v1.1.0/PKGBUILD) · [.SRCINFO](https://github.com/Ardek-Things/ardek-browser-releases/releases/download/linux-v1.1.0/.SRCINFO)
+- **Arch Linux (`PKGBUILD`):** [PKGBUILD](https://github.com/Ardek-Things/ardek-browser-releases/releases/download/linux-v1.1.0/PKGBUILD) · [.SRCINFO](https://github.com/Ardek-Things/ardek-browser-releases/releases/download/linux-v1.1.0/default.SRCINFO)
   ```bash
   mkdir -p ardek-browser-bin && cd ardek-browser-bin
   curl -LO https://github.com/Ardek-Things/ardek-browser-releases/releases/download/linux-v1.1.0/PKGBUILD
