@@ -1,0 +1,50 @@
+Ardek Browser — Licencia de distribución (Todos los derechos reservados)
+=========================================================================
+
+Copyright (c) 2026-2027 Ardek (@ardek_). Todos los derechos reservados.
+
+1. Software gratuito de código cerrado (Freeware)
+-------------------------------------------------
+Ardek Browser (Windows, Linux y Android) se distribuye de forma gratuita como
+software binario de código cerrado. Se te concede una licencia personal,
+gratuita, no exclusiva e intransferible para descargar, instalar y utilizar los
+binarios oficiales publicados en este repositorio.
+
+Salvo en la medida expresamente permitida por la legislación imperativa
+aplicable o por licencias de terceros, no está permitido redistribuir los
+binarios oficiales modificados, venderlos, suplantar la identidad del proyecto
+ni presentarlos como un producto propio.
+
+2. Componentes y bibliotecas de terceros
+----------------------------------------
+Este software utiliza y enlaza componentes de terceros bajo sus propias
+licencias. Dichas licencias prevalecen sobre cualquier restricción anterior
+respecto a esos componentes:
+
+- **Linux (`ardek-browser-linux`)**:
+  - **GTK 4**, **GLib / GIO / Cairo / Pango** y **WebKitGTK 6.0**:
+    licenciados bajo **LGPL-2.1-or-later** (y BSD en partes de WebKit).
+    Se **enlazan dinámicamente** con las bibliotecas instaladas en el sistema
+    del usuario; no se modifican ni se redistribuyen dentro del binario.
+    Puedes actualizar o sustituir libremente las bibliotecas del sistema.
+  - **curl**: licencia MIT/X-derivative.
+  - Crates de Rust y listas públicas de filtrado: detallados en
+    `THIRD-PARTY-NOTICES.txt` dentro de los paquetes `.deb` y `.tar.gz`.
+
+- **Windows (`ArdekBrowser`)**:
+  - Microsoft Edge WebView2 SDK, Velopack (MIT), runtime de .NET/WPF y listas
+    públicas de filtrado: detallados en `THIRD-PARTY-NOTICES.txt` y en
+    https://ardek-browser.pages.dev/licencias.html
+
+3. Sin garantía
+---------------
+Ardek Browser se proporciona «TAL CUAL» («AS IS»), sin garantías expresas ni
+implícitas, en la máxima medida permitida por la ley. Consulta los Términos de
+uso completos en https://ardek-browser.pages.dev/terminos.html y la Política de
+privacidad en https://ardek-browser.pages.dev/privacidad.html.
+
+4. Marcas registradas
+---------------------
+Chrome, Chromium, Brave, Microsoft Edge, Vivaldi, Opera, Windows Hello y
+Bitwarden pertenecen a sus respectivos propietarios. Ardek Browser es un
+proyecto independiente sin afiliación ni respaldo de ninguno de ellos.
